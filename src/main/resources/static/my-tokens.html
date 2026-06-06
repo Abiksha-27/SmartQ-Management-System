@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Tokens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo-box">
+        <div class="logo-circle">👥</div>
+        <div>
+            <h2>SmartQ</h2>
+            
+        </div>
+    </div>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="book-token.html">🎟 Book Token</a>
+    <a href="my-tokens.html">📋 My Tokens</a>
+    <a href="search.html">🔍 Search</a>
+    <a href="live-queue.html">📡 Live Queue Status</a>
+
+    <hr>
+
+    <a href="admin.html">🛡 Admin Panel</a>
+    <a href="staff.html">👤 Staff Panel</a>
+    <a href="login.html">⏻ Logout</a>
+
+</div>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>📋 Tokens</h2>
+
+        <button onclick="loadMyTokens()">
+            View Tokens
+        </button>
+
+        <div id="myTokensResult"></div>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>🎫 Current Token</h2>
+
+        <button onclick="loadCurrentToken()">
+            View Current Token
+        </button>
+
+        <div id="currentTokenResult"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Live Queue Status</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+    <div class="logo-box">
+        <div class="logo-circle">👥</div>
+        <div>
+            <h2>SmartQ</h2>
+            
+        </div>
+    </div>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="book-token.html">🎟 Book Token</a>
+    <a href="my-tokens.html">📋 Tokens</a>
+    <a href="search.html">🔍 Search</a>
+    <a href="live-queue.html">📡 Live Queue Status</a>
+
+    <hr>
+
+    <a href="admin.html">🛡 Admin Panel</a>
+    <a href="staff.html">👤 Staff Panel</a>
+    <a href="login.html">⏻ Logout</a>
+
+</div>
+
+<div class="live-container"id="queueUpdatesCard">
+
+    <div class="card">
+
+        <h2>📡 Live Queue Status</h2>
+
+        <button onclick="loadQueueUpdates()">
+            View Queue Updates
+        </button>
+
+        <div id="queueUpdatesResult"></div>
+
+    </div>
+
+    <br>
+
+    <div class="card">
+
+        <h2>⏱ Check Queue Status</h2>
+
+        <input type="number"
+               id="tokenIdInput"
+               placeholder="Enter Token ID">
+
+        <button onclick="checkQueueStatus()">
+            Check Status
+        </button>
+
+        <div id="queueStatusResult"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

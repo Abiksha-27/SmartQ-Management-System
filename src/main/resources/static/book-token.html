@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+    <title>Book Token</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo-box">
+        <div class="logo-circle">👥</div>
+        <div>
+            <h2>SmartQ</h2>
+           
+        </div>
+    </div>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="book-token.html">🎟 Book Token</a>
+    <a href="my-tokens.html">📋 My Tokens</a>
+    <a href="search.html">🔍 Search</a>
+    <a href="live-queue.html">📡 Live Queue Status</a>
+    <hr>
+    <a href="admin.html">🛡 Admin Panel</a>
+    <a href="staff.html">👤 Staff Panel</a>
+    <a href="login.html">⏻ Logout</a>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h2>🎟 Book Token</h2>
+
+        <input type="text" id="userName" placeholder="Enter Your Name">
+
+        <button onclick="loadOrganizations()">Load Organizations</button>
+
+        <select id="organizationSelect">
+            <option value="">Select Organization</option>
+        </select>
+
+        <button onclick="loadServices()">Load Services</button>
+
+        <select id="serviceSelect">
+            <option value="">Select Service</option>
+        </select>
+
+        <button onclick="bookToken()">Book Token</button>
+
+        <div id="tokenResult"></div>
+
+        <hr>
+
+        <h3>❌ Cancel Booked Token</h3>
+
+        <input type="number" id="cancelTokenId" placeholder="Enter Token ID">
+
+        <button class="btn-skip" onclick="cancelToken()">Cancel Token</button>
+
+        <div id="cancelResult"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

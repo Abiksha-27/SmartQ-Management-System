@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>SmartQ</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="staff.html">Staff Panel</a>
+    <a href="admin.html">Admin Panel</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<div class="container">
+
+    <h1>Admin Control Panel</h1>
+	<div class="admin-card org-card">
+
+	    <h2>🏢 Organization Management</h2>
+
+	    <input type="text" id="orgName" placeholder="Organization Name">
+	    <input type="text" id="orgType" placeholder="Organization Type">
+	    <input type="text" id="orgLocation" placeholder="Location">
+
+	    <button class="btn-green" onclick="addOrganization()">
+	        ➕ Add Organization
+	    </button>
+
+	    <button class="btn-blue" onclick="viewOrganizations()">
+	        📋 View Organizations
+	    </button>
+
+	    <input type="number"
+	           id="deleteOrgId"
+	           placeholder="Enter Organization ID">
+
+	    <button class="btn-red"
+	            onclick="deleteOrganization()">
+	        🗑 Delete Organization
+	    </button>
+
+	</div>
+
+	<div class="admin-card service-card">
+
+	    <h2>⚙ Service Management</h2>
+
+	    <input type="number"
+	           id="serviceOrgId"
+	           placeholder="Organization ID">
+
+	    <input type="text"
+	           id="serviceName"
+	           placeholder="Service Name">
+
+	    <input type="number"
+	           id="avgTime"
+	           placeholder="Average Time">
+
+	    <button class="btn-green"
+	            onclick="addService()">
+	        ➕ Add Service
+	    </button>
+
+	    <button class="btn-purple"
+	            onclick="viewServices()">
+	        📋 View Services
+	    </button>
+
+	    <input type="number"
+	           id="deleteServiceId"
+	           placeholder="Enter Service ID">
+
+	    <button class="btn-red"
+	            onclick="deleteService()">
+	        🗑 Delete Service
+	    </button>
+
+	</div>
+	<div class="admin-card">
+	      <div id="adminResult"></div>
+	  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

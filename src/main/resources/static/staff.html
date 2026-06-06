@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Staff Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>SmartQ</h2>
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="staff.html">Staff Panel</a>
+    <a href="admin.html">Admin Panel</a>
+    <a href="login.html">Logout</a>
+</div>
+
+<div class="staff-container">
+
+    <div class="staff-card">
+
+        <h2 class="staff-title">Manage Queue</h2>
+
+        <input
+            type="number"
+            id="serviceId"
+            class="staff-input"
+            placeholder="Enter Service ID">
+
+        <button
+            class="staff-btn btn-view"
+            onclick="viewWaitingQueue()">
+            📋 View Waiting Queue
+        </button>
+
+        <button
+            class="staff-btn btn-call"
+            onclick="callNextToken()">
+            📢 Call Next Token
+        </button>
+
+        <hr>
+
+        <input
+            type="number"
+            id="tokenId"
+            class="staff-input"
+            placeholder="Enter Token ID">
+
+        <button
+            class="staff-btn btn-complete"
+            onclick="completeToken()">
+            ✅ Complete Token
+        </button>
+
+        <button
+            class="staff-btn btn-skip"
+            onclick="skipToken()">
+            ⏭ Skip Token
+        </button>
+
+        <div id="staffResult"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

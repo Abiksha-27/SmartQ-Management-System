@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Smart Queue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <div class="logo-box">
+        <div class="logo-circle">👥</div>
+        <div>
+            <h2>SmartQ</h2>
+           
+        </div>
+    </div>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="book-token.html">🎟 Book Token</a>
+    <a href="my-tokens.html">📋 My Tokens</a>
+    <a href="search.html">🔍 Search</a>
+    <a href="live-queue.html">📡 Live Queue Status</a>
+    <hr>
+    <a href="admin.html">🛡 Admin Panel</a>
+    <a href="staff.html">👤 Staff Panel</a>
+    <a href="login.html">⏻ Logout</a>
+</div>
+
+<div class="main-content">
+
+    <section class="hero">
+        <h1>SmartQ Management System</h1>
+        
+    </section>
+
+    <section class="dashboard-panel">
+
+        <div class="stats">
+
+            <div class="card-box pink">
+                <h3>Organizations</h3>
+                <p id="orgCount">0</p>
+            </div>
+
+            <div class="card-box teal">
+                <h3>Services</h3>
+                <p id="serviceCount">0</p>
+            </div>
+
+            <div class="card-box blue">
+                <h3>Total Tokens</h3>
+                <p id="tokenCount">0</p>
+            </div>
+
+            <div class="card-box orange">
+                <h3>Waiting</h3>
+                <p id="waitingCount">0</p>
+            </div>
+
+            <div class="card-box purple">
+                <h3>Processing</h3>
+                <p id="processingCount">0</p>
+            </div>
+
+            <div class="card-box green">
+                <h3>Completed</h3>
+                <p id="completedCount">0</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+    loadCounts();
+</script>
+
+</body>
+</html>
